@@ -1,0 +1,11 @@
+body{
+    background-color: white;
+}
+
+.titulo_img{
+    display: flex;
+
+}
+img{
+    height: 8em;
+}
